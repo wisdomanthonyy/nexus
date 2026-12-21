@@ -48,3 +48,7 @@ Notes:
 ## Verification
 
 Checked against the live domains on 2026-12-21: all 7 domains UP, exit code `0`.
+
+---
+
+Built with [EntryAgents.dev](https://entryagents.dev).
